@@ -47,7 +47,7 @@
 
 ### 👨‍💻 About Me 
 
-- 🧑‍💻 .NET & Blazor Developer  
+- 🧑‍💻 .NET Full Stack Developer with 2+ years of professional experience
 - 🌍 I build responsive web apps with a focus on performance  
 - 🎓 Business Management student @ AOU to bridge tech + strategy  
 - 🧠 Always learning — tech, design, cloud, and architecture  
