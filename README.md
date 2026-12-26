@@ -13,6 +13,8 @@
   <img src="https://img.shields.io/github/followers/Hamza-Bek?label=Follow&style=social" alt="GitHub followers" />
 </a>
 
+### ☕ Support Me
+
 
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&center=true&width=435&lines=Software+Engineer;Full+Stack+.NET+Developer;Windows+Developer;Blazor+%7C+Azure+%7C+XAML+%7C+WinUI+3" alt="Typing SVG" />
