@@ -13,13 +13,7 @@
   <img src="https://img.shields.io/github/followers/Hamza-Bek?label=Follow&style=social" alt="GitHub followers" />
 </a>
 
-### ☕ Support Me
 
-<p align="center">
-  <a href="https://coff.ee/HamzaBek" target="_blank">
-    <img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-%23FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee" />
-  </a>
-</p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&center=true&width=435&lines=Software+Engineer;Full+Stack+.NET+Developer;Windows+Developer;Blazor+%7C+Azure+%7C+XAML+%7C+WinUI+3" alt="Typing SVG" />
 
