@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/github/followers/Hamza-Bek?label=Follow&style=social" alt="GitHub followers" />
 </a>
 
-### ☕ What i do?
+### ☕ What do i do?
 
 
 
